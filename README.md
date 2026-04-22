@@ -6,8 +6,8 @@ Front-End Developer focused on React.js / Next.js · TypeScript · REST API
 React.js · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Prisma ORM · MySQL · Python
 
 ## 📌 Featured Projects
-- **[Sepasi Affiliate Shop](https://github.com/stefanus28/affiliate-shop)** — Next.js 15 e-commerce + click tracking dashboard
-- **[Sepasi Admin Panel](https://github.com/stefanus28/admin-affiliate-shop)** — Product CRUD + analytics dengan Recharts
+- **[Sepasi Affiliate Shop](https://github.com/stefanus28/sepasi-ecommerce)** — Next.js 15 e-commerce + click tracking dashboard
+- **[Sepasi Admin Panel](https://github.com/stefanus28/sepasi-admin)** — Product CRUD + analytics dengan Recharts
 - **[BPS Voting System](https://github.com/stefanus28/bps-voting-system)** — Internal voting system untuk instansi pemerintah
 - **[Engagement Monitor](https://github.com/stefanus28/engagement-monitor)** — Real-time focus detection dengan MediaPipe + PyQt5
 
