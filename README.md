@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Stefanus Rico 👋
 
-<!--
-**stefanus28/stefanus28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer focused on React.js / Next.js · TypeScript · REST API
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+React.js · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Prisma ORM · MySQL · Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- **[Sepasi Affiliate Shop](https://github.com/stefanus28/affiliate-shop)** — Next.js 15 e-commerce + click tracking dashboard
+- **[Sepasi Admin Panel](https://github.com/stefanus28/admin-affiliate-shop)** — Product CRUD + analytics dengan Recharts
+- **[BPS Voting System](https://github.com/stefanus28/bps-voting-system)** — Internal voting system untuk instansi pemerintah
+- **[Engagement Monitor](https://github.com/stefanus28/engagement-monitor)** — Real-time focus detection dengan MediaPipe + PyQt5
+
+## 📫 Contact
+stefanus2814@gmail.com · [LinkedIn](https://linkedin.com/in/stefanus-rico-yanuar)
