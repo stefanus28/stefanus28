@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="t d">
+<title id="t">Mari membangun sesuatu yang berguna</title>
+<desc id="d">Terbuka untuk peluang Junior Web Developer, dari backend Laravel sampai antarmuka.</desc>
+<defs><pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#121D2C"/></pattern><radialGradient id="gl" cx="1000" cy="60" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2A93B" stop-opacity="0.14"/><stop offset="1" stop-color="#F2A93B" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="1200" height="230" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="230" fill="#0B111B"/><rect width="1200" height="230" fill="url(#g1)"/><rect width="1200" height="230" fill="url(#gl)"/>
+<rect x="0" y="0" width="8" height="230" fill="#F2A93B"/>
+<text x="64" y="62" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14" font-weight="bold" fill="#F2A93B" text-anchor="start" textLength="147.0" lengthAdjust="spacing" >// HUBUNGI SAYA</text>
+<text x="62" y="126" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="50" font-weight="700" fill="#F3EEE3" text-anchor="start" textLength="990.0" lengthAdjust="spacingAndGlyphs">Mari membangun sesuatu yang berguna.</text>
+<text x="64" y="166" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18" font-weight="normal" fill="#B8C4D4" text-anchor="start">Terbuka untuk peluang Junior Web Developer, dari backend Laravel sampai antarmuka.</text>
+<text x="64" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#5B6E88" text-anchor="start" textLength="117.3" lengthAdjust="spacing" >stefanus28 / main</text>
+<text x="1136" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#5B6E88" text-anchor="end" textLength="144.9" lengthAdjust="spacing" >7.85° S  ·  112.02° E</text>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="1200" height="138" role="img" aria-labelledby="t d">
+<title id="t">Ringkasan dalam angka</title>
+<desc id="d">IPK 3,60; 34 pegawai BPS memakai antarmuka voting; 2–3 minggu membangun dua aplikasi Next.js 15 untuk klien; 6 proyek pilihan.</desc>
+<defs></defs>
+<rect x="0.5" y="0.5" width="1199" height="137" rx="16" fill="#101A28" stroke="#22324A"/>
+<rect x="34.0" y="22" width="26" height="3" rx="1.5" fill="#F2A93B"/>
+<text x="33.0" y="74" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="44" font-weight="700" fill="#F2A93B" text-anchor="start" textLength="96.8" lengthAdjust="spacingAndGlyphs">3,60</text>
+<text x="34.0" y="102" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#B8C4D4" text-anchor="start">IPK S1 Teknik Informatika</text>
+<text x="34.0" y="120" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#8396AE" text-anchor="start">Universitas Dian Nuswantoro</text>
+<line x1="300.0" y1="26" x2="300.0" y2="112" stroke="#22324A"/>
+<rect x="334.0" y="22" width="26" height="3" rx="1.5" fill="#4FC3A6"/>
+<text x="333.0" y="74" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="44" font-weight="700" fill="#4FC3A6" text-anchor="start" textLength="48.4" lengthAdjust="spacingAndGlyphs">34</text>
+<text x="334.0" y="102" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#B8C4D4" text-anchor="start">pegawai BPS Kediri memakai</text>
+<text x="334.0" y="120" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#8396AE" text-anchor="start">antarmuka voting yang saya bangun</text>
+<line x1="600.0" y1="26" x2="600.0" y2="112" stroke="#22324A"/>
+<rect x="634.0" y="22" width="26" height="3" rx="1.5" fill="#6FB1FF"/>
+<text x="633.0" y="74" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="44" font-weight="700" fill="#6FB1FF" text-anchor="start" textLength="72.6" lengthAdjust="spacingAndGlyphs">2–3</text>
+<text x="634.0" y="102" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#B8C4D4" text-anchor="start">minggu untuk dua aplikasi</text>
+<text x="634.0" y="120" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#8396AE" text-anchor="start">Next.js 15 bagi klien freelance</text>
+<line x1="900.0" y1="26" x2="900.0" y2="112" stroke="#22324A"/>
+<rect x="934.0" y="22" width="26" height="3" rx="1.5" fill="#F0705A"/>
+<text x="933.0" y="74" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="44" font-weight="700" fill="#F0705A" text-anchor="start" textLength="26.4" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="934.0" y="102" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#B8C4D4" text-anchor="start">proyek pilihan: Laravel, PHP,</text>
+<text x="934.0" y="120" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="13.5" font-weight="normal" fill="#8396AE" text-anchor="start">Next.js, dan computer vision</text>
+</svg>

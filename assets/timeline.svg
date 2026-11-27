@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" width="1200" height="478" role="img" aria-labelledby="t d">
+<title id="t">Perjalanan pendidikan dan proyek</title>
+<desc id="d">Linimasa: S1 Teknik Informatika Agustus 2022 sampai April 2026; magang BPS Kabupaten Kediri September 2024 sampai Januari 2025; Deathless Empire 2025; Sepasi 2025; Engagement Monitor skripsi 2025 sampai 2026; SIMHAK WBP Agustus 2026.</desc>
+<defs></defs>
+<rect x="0.5" y="0.5" width="1199" height="477" rx="18" fill="#101A28" stroke="#22324A"/>
+<text x="32" y="40" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14" font-weight="bold" fill="#F2A93B" text-anchor="start" textLength="226.8" lengthAdjust="spacing" >$ git log --graph --oneline</text>
+<line x1="486.4" y1="70" x2="486.4" y2="434" stroke="#22324A" stroke-dasharray="3 6"/>
+<text x="486.4" y="456" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#8396AE" text-anchor="middle" textLength="30.0" lengthAdjust="spacing" >2023</text>
+<line x1="659.1" y1="70" x2="659.1" y2="434" stroke="#22324A" stroke-dasharray="3 6"/>
+<text x="659.1" y="456" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#8396AE" text-anchor="middle" textLength="30.0" lengthAdjust="spacing" >2024</text>
+<line x1="831.8" y1="70" x2="831.8" y2="434" stroke="#22324A" stroke-dasharray="3 6"/>
+<text x="831.8" y="456" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#8396AE" text-anchor="middle" textLength="30.0" lengthAdjust="spacing" >2025</text>
+<line x1="1004.5" y1="70" x2="1004.5" y2="434" stroke="#22324A" stroke-dasharray="3 6"/>
+<text x="1004.5" y="456" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#8396AE" text-anchor="middle" textLength="30.0" lengthAdjust="spacing" >2026</text>
+<rect x="12" y="81.0" width="1176" height="52" rx="10" fill="#0E1826"/>
+<text x="32" y="105.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="182.7" lengthAdjust="spacing" >S1 Teknik Informatika</text>
+<text x="32" y="124.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="262.2" lengthAdjust="spacing" >Universitas Dian Nuswantoro · IPK 3,60</text>
+<rect x="413.8" y="100.0" width="633.9000000000001" height="14" rx="7" fill="#F3EEE3" fill-opacity="0.22" stroke="#F3EEE3" stroke-width="1.6"/>
+<circle cx="413.8" cy="107.0" r="6" fill="#F3EEE3" stroke="#101A28" stroke-width="2"/><circle cx="1047.7" cy="107.0" r="6" fill="#F3EEE3" stroke="#101A28" stroke-width="2"/>
+<text x="730.75" y="111.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#F3EEE3" text-anchor="middle" textLength="142.5" lengthAdjust="spacing" >Ags 2022 – Apr 2026</text>
+<text x="32" y="163.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="252.3" lengthAdjust="spacing" >Magang · BPS Kabupaten Kediri</text>
+<text x="32" y="182.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="117.3" lengthAdjust="spacing" >bps-voting-system</text>
+<rect x="774.8" y="158.0" width="67.40000000000009" height="14" rx="7" fill="#4FC3A6" fill-opacity="0.22" stroke="#4FC3A6" stroke-width="1.6"/>
+<circle cx="774.8" cy="165.0" r="6" fill="#4FC3A6" stroke="#101A28" stroke-width="2"/><circle cx="842.2" cy="165.0" r="6" fill="#4FC3A6" stroke="#101A28" stroke-width="2"/>
+<text x="858.2" y="169.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#B8C4D4" text-anchor="start" textLength="142.5" lengthAdjust="spacing" >Sep 2024 – Jan 2025</text>
+<rect x="12" y="197.0" width="1176" height="52" rx="10" fill="#0E1826"/>
+<text x="32" y="221.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="139.2" lengthAdjust="spacing" >Deathless Empire</text>
+<text x="32" y="240.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="241.5" lengthAdjust="spacing" >deathless-project · tim 2 developer</text>
+<rect x="831.8" y="216.0" width="172.70000000000005" height="14" rx="7" fill="#F0705A" fill-opacity="0.06" stroke="#F0705A" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="918.15" y="227.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#B8C4D4" text-anchor="middle" textLength="30.0" lengthAdjust="spacing" >2025</text>
+<text x="32" y="279.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="52.2" lengthAdjust="spacing" >Sepasi</text>
+<text x="32" y="298.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="269.1" lengthAdjust="spacing" >sepasi-admin · sepasi-ecommerce · klien</text>
+<rect x="831.8" y="274.0" width="172.70000000000005" height="14" rx="7" fill="#6FB1FF" fill-opacity="0.06" stroke="#6FB1FF" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="918.15" y="285.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#B8C4D4" text-anchor="middle" textLength="127.5" lengthAdjust="spacing" >2025 · 2–3 minggu</text>
+<rect x="12" y="313.0" width="1176" height="52" rx="10" fill="#0E1826"/>
+<text x="32" y="337.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="156.6" lengthAdjust="spacing" >Engagement Monitor</text>
+<text x="32" y="356.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="193.2" lengthAdjust="spacing" >skripsi S1 · computer vision</text>
+<rect x="831.8" y="332.0" width="215.9000000000001" height="14" rx="7" fill="#B79CFF" fill-opacity="0.22" stroke="#B79CFF" stroke-width="1.6"/>
+<circle cx="831.8" cy="339.0" r="6" fill="#B79CFF" stroke="#101A28" stroke-width="2"/><circle cx="1047.7" cy="339.0" r="6" fill="#B79CFF" stroke="#101A28" stroke-width="2"/>
+<text x="815.8" y="343.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#B8C4D4" text-anchor="end" textLength="82.5" lengthAdjust="spacing" >2025 – 2026</text>
+<text x="32" y="395.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="14.5" font-weight="bold" fill="#F3EEE3" text-anchor="start" textLength="87.0" lengthAdjust="spacing" >SIMHAK WBP</text>
+<text x="32" y="414.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="11.5" font-weight="normal" fill="#8396AE" text-anchor="start" textLength="138.0" lengthAdjust="spacing" >prototipe Laravel 13</text>
+<circle cx="1104.7" cy="397.0" r="9" fill="#F2A93B" stroke="#101A28" stroke-width="2.5"/>
+<circle cx="1104.7" cy="397.0" r="14" fill="none" stroke="#F2A93B" stroke-opacity="0.5"><animate attributeName="r" values="10;20" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0" dur="2.2s" repeatCount="indefinite"/></circle>
+<rect x="938.7" y="385.0" width="142" height="24" rx="12" fill="#F2A93B"/>
+<text x="1009.7" y="401.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="bold" fill="#1A1204" text-anchor="middle" textLength="82.5" lengthAdjust="spacing" >HEAD → main</text>
+<text x="922.7" y="401.0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12.5" font-weight="normal" fill="#B8C4D4" text-anchor="end" textLength="90.0" lengthAdjust="spacing" >Agustus 2026</text>
+<text x="1168" y="40" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, 'Liberation Mono', monospace" font-size="12" font-weight="normal" fill="#5B6E88" text-anchor="end" textLength="309.6" lengthAdjust="spacing" >garis putus-putus = periode setingkat tahun</text>
+</svg>
